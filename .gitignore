@@ -1,9 +1,8 @@
 target/
-.env
-.env.local
 .tmp/
 *.swp
 .DS_Store
 node_modules
 site/
 __pycache__/
+config.bat
